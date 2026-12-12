@@ -1,0 +1,87 @@
+{
+  "site": {
+    "name": "Vignesh M Shet",
+    "program": "MBA",
+    "specialisation": "Global Finance Markets",
+    "batch": "2026",
+    "headline": "Understanding Markets. Creating Financial Perspectives.",
+    "intro": "Welcome to my professional portfolio. This website brings together my academic journey, projects, professional interests and learning from Business Communication.",
+    "email": "",
+    "linkedin": "",
+    "instagram": "",
+    "resumeUrl": "",
+    "videoUrl": "",
+    "reflectionPdfUrl": "",
+    "acknowledgement": "I sincerely acknowledge my Business Communication Professor for encouraging us to build our professional identity through a website, LinkedIn presence and video CV. This initiative has encouraged me to reflect on how I communicate my skills, learning and professional aspirations."
+  },
+  "about": {
+    "heading": "About Me",
+    "body": "I am Vignesh M Shet, an MBA student specialising in Global Finance Markets. My academic journey is helping me build an understanding of financial markets, business communication and the role of informed decision-making in organisations. I am interested in developing my knowledge of global financial markets and strengthening the skills needed to contribute professionally in this field. This portfolio documents my learning, projects and development.\\n\\nMy career goal is to build a meaningful career connected to finance and global markets. I aim to keep learning, communicate clearly and approach professional challenges with curiosity and discipline.",
+    "strengths": [
+      {
+        "title": "Analytical thinking",
+        "evidence": "Add a specific project, assignment or example that demonstrates this strength."
+      },
+      {
+        "title": "Communication",
+        "evidence": "Add a specific presentation, debate, group discussion or other example."
+      },
+      {
+        "title": "Continuous learning",
+        "evidence": "Add a relevant course, certification or learning milestone."
+      }
+    ]
+  },
+  "experience": [],
+  "projects": [],
+  "mbaJourney": {
+    "heading": "My MBA Journey",
+    "intro": "A record of learning and development throughout the MBA programme.",
+    "milestones": [
+      {
+        "period": "Semester 1",
+        "title": "Add your milestone",
+        "description": "Add relevant subjects, activities, projects or learning."
+      },
+      {
+        "period": "Semester 2",
+        "title": "Add your milestone",
+        "description": "Add relevant subjects, activities, projects or learning."
+      },
+      {
+        "period": "Semester 3",
+        "title": "Add your milestone",
+        "description": "Add relevant subjects, activities, projects or learning."
+      },
+      {
+        "period": "Semester 4",
+        "title": "Add your milestone",
+        "description": "Add relevant subjects, activities, projects or learning."
+      }
+    ]
+  },
+  "businessCommunication": {
+    "intro": "This section brings together the learning resources, assessments and classroom activities required for the Business Communication course.",
+    "notes": [],
+    "cies": [],
+    "cie4Products": [],
+    "classVideos": [],
+    "mastersSeries": [],
+    "activities": []
+  },
+  "blog": [],
+  "videoCv": {
+    "description": "A three-minute professional introduction covering my background, skills supported by evidence, the value I can offer and my career direction.",
+    "youtubeUrl": ""
+  },
+  "reflection": {
+    "body": "Add your own 500–700 word reflection here. Address all four questions from the assignment: (1) What did I learn? Include five important learnings with examples. (2) What did I absorb, and from whom? Include your professor, at least three Masters Video Series speakers and classmates, with specific lessons. (3) Which qualities will I adopt? Explain three to five qualities and how you will practise them. (4) Before and after: describe one way your communication has changed since the beginning of the course.",
+    "pdfUrl": ""
+  },
+  "gallery": [],
+  "contact": {
+    "collegeEmail": "",
+    "linkedin": "",
+    "instagram": ""
+  }
+}
